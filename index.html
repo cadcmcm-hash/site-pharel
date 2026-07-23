@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHAREL'S CLUB — Club de Football</title>
+<meta name="description" content="Site officiel de PHAREL'S CLUB : actualités, équipe, calendrier des matchs et vie du club.">
+
+<!-- Polices -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Icônes -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Notre feuille de style -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== BARRE DE NAVIGATION ===== -->
+<header class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="#accueil" class="logo">
+      <span class="logo-badge">PC</span>
+      <span class="logo-text">PHAREL'S <strong>CLUB</strong></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#accueil" class="active">Accueil</a>
+      <a href="#club">Le Club</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#matchs">Matchs</a>
+      <a href="#actualites">Actualités</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn btn-primary nav-cta">Nous rejoindre</a>
+
+    <button class="burger" id="burger" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="accueil">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1920&q=80" alt="Stade de football au coucher du soleil">
+    <div class="hero-overlay"></div>
+    <div class="hero-line"></div>
+  </div>
+
+  <div class="container hero-content">
+    <p class="eyebrow"><span class="dot"></span> Saison 2025 / 2026</p>
+    <h1 class="hero-title">L'ESPRIT<br><span class="text-gradient">D'ÉQUIPE</span><br>AVANT TOUT</h1>
+    <p class="hero-subtitle">PHAREL'S CLUB est un club de football porté par la passion, la discipline et l'envie de faire briller nos couleurs à chaque match.</p>
+    <div class="hero-actions">
+      <a href="#matchs" class="btn btn-primary">Voir le calendrier <i class="fa-solid fa-arrow-right"></i></a>
+      <a href="#club" class="btn btn-outline">Découvrir le club</a>
+    </div>
+  </div>
+
+  <a href="#stats" class="scroll-cue" aria-label="Défiler vers le bas">
+    <i class="fa-solid fa-chevron-down"></i>
+  </a>
+</section>
+
+<!-- ===== SCOREBOARD / STATS ===== -->
+<section class="scoreboard" id="stats">
+  <div class="container scoreboard-grid">
+    <div class="score-item">
+      <span class="score-num" data-target="12">0</span>
+      <span class="score-label">Titres remportés</span>
+    </div>
+    <div class="score-item">
+      <span class="score-num" data-target="128">0</span>
+      <span class="score-label">Matchs joués</span>
+    </div>
+    <div class="score-item">
+      <span class="score-num" data-target="24">0</span>
+      <span class="score-label">Joueurs licenciés</span>
+    </div>
+    <div class="score-item">
+      <span class="score-num" data-target="8">0</span>
+      <span class="score-label">Années d'existence</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LE CLUB ===== -->
+<section class="section club" id="club">
+  <div class="container club-grid">
+    <div class="club-media">
+      <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1000&q=80" alt="Joueurs de PHAREL'S CLUB à l'entraînement">
+      <div class="club-media-badge">
+        <i class="fa-solid fa-trophy"></i>
+        <div>
+          <strong>Champion Régional</strong>
+          <span>2024</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="club-text">
+      <p class="eyebrow"><span class="dot"></span> Notre histoire</p>
+      <h2 class="section-title">Un club, une famille,<br>une seule ambition</h2>
+      <p class="section-desc">
+        Fondé par des passionnés de ballon rond, PHAREL'S CLUB est né d'une conviction simple :
+        le football est un formidable outil de dépassement de soi et de cohésion. Depuis nos débuts,
+        nous formons des joueurs sur le terrain comme en dehors, avec exigence et bienveillance.
+      </p>
+
+      <div class="values">
+        <div class="value-item">
+          <i class="fa-solid fa-shield-halved"></i>
+          <div>
+            <strong>Discipline</strong>
+            <span>Rigueur à l'entraînement comme en match.</span>
+          </div>
+        </div>
+        <div class="value-item">
+          <i class="fa-solid fa-people-group"></i>
+          <div>
+            <strong>Solidarité</strong>
+            <span>Un collectif avant les individualités.</span>
+          </div>
+        </div>
+        <div class="value-item">
+          <i class="fa-solid fa-fire"></i>
+          <div>
+            <strong>Passion</strong>
+            <span>Le même feu à chaque coup d'envoi.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ÉQUIPE ===== -->
+<section class="section team" id="equipe">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span> L'effectif</p>
+      <h2 class="section-title">Nos joueurs clés</h2>
+      <p class="section-desc">Le talent et l'engagement de ceux qui portent nos couleurs chaque week-end.</p>
+    </div>
+
+    <div class="team-grid" id="teamGrid">
+      <!-- Les cartes joueurs sont injectées ici par js/script.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== MATCHS ===== -->
+<section class="section matches" id="matchs">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span> Calendrier</p>
+      <h2 class="section-title">Prochains matchs</h2>
+      <p class="section-desc">Venez nombreux nous soutenir, à domicile comme à l'extérieur.</p>
+    </div>
+
+    <div class="matches-list" id="matchesList">
+      <!-- Les matchs sont injectés ici par js/script.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACTUALITÉS ===== -->
+<section class="section news" id="actualites">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span> Le mag du club</p>
+      <h2 class="section-title">Dernières actualités</h2>
+    </div>
+
+    <div class="news-grid">
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?auto=format&fit=crop&w=700&q=80" alt="Entraînement de l'équipe">
+        <div class="news-body">
+          <span class="news-tag">Entraînement</span>
+          <h3>Reprise de la préparation physique</h3>
+          <p>L'équipe a repris le chemin des entraînements avec un programme intensif avant le premier match officiel.</p>
+          <a href="#" class="news-link">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?auto=format&fit=crop&w=700&q=80" alt="Célébration après victoire">
+        <div class="news-body">
+          <span class="news-tag">Résultat</span>
+          <h3>Victoire éclatante en championnat</h3>
+          <p>PHAREL'S CLUB s'impose 3-1 face à son rival historique dans un match plein de rebondissements.</p>
+          <a href="#" class="news-link">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=700&q=80" alt="Supporters dans les tribunes">
+        <div class="news-body">
+          <span class="news-tag">Vie du club</span>
+          <h3>Merci à nos supporters !</h3>
+          <p>Un immense merci à tous les supporters venus en nombre nous encourager lors du dernier derby.</p>
+          <a href="#" class="news-link">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALERIE ===== -->
+<section class="section gallery" id="galerie">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span> En images</p>
+      <h2 class="section-title">Galerie du club</h2>
+    </div>
+  </div>
+
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=700&q=80" alt="Ballon de football sur le terrain">
+    <img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=700&q=80" alt="Match de football en action">
+    <img src="https://images.unsplash.com/photo-1550881111-7cfde14b8073?auto=format&fit=crop&w=700&q=80" alt="Stade vu de nuit">
+    <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=700&q=80" alt="Joueur qui frappe le ballon">
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-text">
+      <p class="eyebrow"><span class="dot"></span> Rejoignez l'aventure</p>
+      <h2 class="section-title">Contactez<br>PHAREL'S CLUB</h2>
+      <p class="section-desc">Une question, une envie de nous rejoindre, un partenariat ? Écrivez-nous, nous vous répondons rapidement.</p>
+
+      <ul class="contact-info">
+        <li><i class="fa-solid fa-location-dot"></i> Terrain Municipal, Douala, Cameroun</li>
+        <li><i class="fa-solid fa-phone"></i> +237 6XX XXX XXX</li>
+        <li><i class="fa-solid fa-envelope"></i> contact@pharelsclub.cm</li>
+      </ul>
+
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm" action="php/contact.php" method="POST">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="vous@email.com" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="sujet">Sujet</label>
+        <input type="text" id="sujet" name="sujet" placeholder="Objet de votre message" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">
+        Envoyer le message <i class="fa-solid fa-paper-plane"></i>
+      </button>
+      <p class="form-feedback" id="formFeedback"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-badge">PC</span>
+      <span class="logo-text">PHAREL'S <strong>CLUB</strong></span>
+    </div>
+    <p class="footer-copy">&copy; <span id="year"></span> PHAREL'S CLUB — Tous droits réservés.</p>
+    <p class="footer-credit">Site conçu avec passion pour le football.</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
